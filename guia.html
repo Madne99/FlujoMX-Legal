@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía Completa y Manual Fiscal 2026 — FlujoMX</title>
+  <meta name="description" content="Manual completo de FlujoMX y guía práctica de finanzas e impuestos en México 2026: nómina, aguinaldo, prima vacacional, tarjetas TDC, deducciones D01-D10, RESICO 626, CFDI 4.0 y preguntas frecuentes." />
+  <style>
+    :root,
+    [data-theme="light"] {
+      --bg: #F3F6FB;
+      --bg-hero: linear-gradient(180deg, #E6EDF8 0%, #F3F6FB 65%, #F3F6FB 100%);
+      --bg-elev: #FFFFFF;
+      --bg-soft: #EEF2F9;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: rgba(15, 23, 42, 0.08);
+      --border-strong: rgba(15, 23, 42, 0.15);
+      --primary: #4F46E5;
+      --primary-hover: #4338CA;
+      --primary-soft: rgba(79, 70, 229, 0.09);
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.10);
+      --amber: #B45309;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --card-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+      --nav-bg: rgba(243, 246, 251, 0.88);
+      --code-bg: #EEF2F9;
+    }
+    [data-theme="dark"] {
+      --bg: #070C17;
+      --bg-hero: linear-gradient(180deg, #10192D 0%, #070C17 100%);
+      --bg-elev: #0E1626;
+      --bg-soft: #131E33;
+      --text: #F8FAFC;
+      --text-muted: #94A3B8;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --primary: #6366F1;
+      --primary-hover: #818CF8;
+      --primary-soft: rgba(99, 102, 241, 0.16);
+      --emerald: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+      --nav-bg: rgba(7, 12, 23, 0.86);
+      --code-bg: #172238;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+    }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.10);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .brand-mx { color: var(--emerald); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-back {
+      padding: 9px 15px; border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elev);
+      font-size: 13px; font-weight: 700;
+      box-shadow: var(--card-shadow);
+    }
+    .btn-back:hover { background: var(--bg-soft); }
+    .btn-icon {
+      width: 38px; height: 38px; border-radius: 11px;
+      border: 1px solid var(--border); background: var(--bg-elev);
+      color: var(--text); cursor: pointer; display: grid; place-items: center;
+      font-size: 15px; box-shadow: var(--card-shadow);
+    }
+
+    /* Hero */
+    .guide-hero {
+      background: var(--bg-hero);
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-size: 12px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--primary); margin-bottom: 10px;
+    }
+    .guide-hero h1 {
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.1; letter-spacing: -0.03em; font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .guide-hero p {
+      font-size: 17px; color: var(--text-muted); max-width: 720px; margin-bottom: 24px;
+    }
+
+    /* Search + Category Bar */
+    .controls-row {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    }
+    .search-wrap {
+      position: relative; flex: 1; min-width: 260px; max-width: 480px;
+    }
+    .search-input {
+      width: 100%; padding: 13px 16px 13px 42px;
+      border-radius: 14px; border: 1px solid var(--border-strong);
+      background: var(--bg-elev); color: var(--text);
+      font-size: 15px; outline: none; box-shadow: var(--card-shadow);
+    }
+    .search-input:focus { border-color: var(--primary); }
+    .search-icon {
+      position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+      color: var(--text-muted); pointer-events: none; font-size: 15px;
+    }
+    .cat-pills {
+      display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .cat-pill {
+      padding: 10px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-elev);
+      color: var(--text-muted); font-size: 13px; font-weight: 700;
+      cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .cat-pill.active {
+      background: var(--primary); color: #FFFFFF; border-color: var(--primary);
+    }
+
+    /* Disclaimer Banner */
+    .notice-box {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .notice-box strong { color: var(--amber); }
+
+    /* Main Layout: Sidebar + Content */
+    .layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 36px;
+      padding: 36px 0 72px;
+      align-items: start;
+    }
+    aside {
+      position: sticky;
+      top: 88px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--card-shadow);
+      max-height: calc(100vh - 110px);
+      overflow-y: auto;
+    }
+    .toc-group { margin-bottom: 18px; }
+    .toc-group:last-child { margin-bottom: 0; }
+    .toc-label {
+      font-size: 11px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--primary); margin-bottom: 8px;
+    }
+    .toc-list { list-style: none; display: grid; gap: 6px; }
+    .toc-list a {
+      font-size: 13px; color: var(--text-muted); font-weight: 500;
+      display: block; padding: 4px 8px; border-radius: 8px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .toc-list a:hover { background: var(--bg-soft); color: var(--text); }
+
+    /* Content Sections */
+    .content-col { display: grid; gap: 44px; min-width: 0; }
+    .section-block { display: grid; gap: 20px; }
+    .section-title-bar {
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
+    }
+    .section-title-bar h2 {
+      font-size: clamp(22px, 2.6vw, 30px);
+      letter-spacing: -0.025em;
+      font-weight: 800;
+    }
+    .section-title-bar p {
+      font-size: 15px; color: var(--text-muted); margin-top: 4px;
+    }
+
+    .article-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 30px;
+      box-shadow: var(--card-shadow);
+      scroll-margin-top: 88px;
+    }
+    .article-badge {
+      display: inline-block;
+      font-size: 11px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--primary); background: var(--primary-soft);
+      padding: 4px 10px; border-radius: 8px; margin-bottom: 10px;
+    }
+    .article-badge.green { color: var(--emerald); background: var(--emerald-soft); }
+    .article-card h3 {
+      font-size: 20px; letter-spacing: -0.02em; font-weight: 800;
+      margin-bottom: 12px; line-height: 1.25;
+    }
+    .article-card h4 {
+      font-size: 15px; font-weight: 800; margin: 18px 0 8px; color: var(--text);
+    }
+    .article-card p {
+      font-size: 15px; color: var(--text-muted); margin-bottom: 12px;
+    }
+    .article-card p:last-child { margin-bottom: 0; }
+    .article-card ul, .article-card ol {
+      padding-left: 22px; margin: 8px 0 14px;
+      display: grid; gap: 9px;
+      font-size: 15px; color: var(--text-muted);
+    }
+    .article-card li strong { color: var(--text); }
+
+    .formula-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 14px 0;
+      display: grid;
+      gap: 12px;
+    }
+    .formula-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 14px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--bg-soft);
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: var(--text); }
+
+    .law-note {
+      font-size: 13px; color: var(--text-muted);
+      background: var(--bg-soft);
+      padding: 10px 14px; border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    /* FAQ Accordion inside Guide */
+    .faq-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--card-shadow);
+      overflow: hidden;
+      scroll-margin-top: 88px;
+    }
+    .faq-btn {
+      width: 100%; background: transparent; border: none;
+      padding: 20px 24px; text-align: left; color: var(--text);
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+      cursor: pointer;
+    }
+    .faq-btn-title { font-size: 16px; font-weight: 800; line-height: 1.35; }
+    .faq-chev { font-size: 18px; color: var(--text-muted); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-card.open .faq-chev { transform: rotate(180deg); color: var(--primary); }
+    .faq-body {
+      display: none;
+      padding: 0 24px 22px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+    .faq-card.open .faq-body { display: block; }
+    .faq-body p { font-size: 15px; color: var(--text-muted); margin-bottom: 10px; }
+    .faq-body ul, .faq-body ol {
+      padding-left: 22px; margin: 8px 0 12px;
+      display: grid; gap: 8px; font-size: 15px; color: var(--text-muted);
+    }
+    .faq-body strong { color: var(--text); }
+    .faq-body h4 { font-size: 14px; font-weight: 800; margin: 14px 0 6px; color: var(--text); }
+
+    .empty-state {
+      display: none; text-align: center; padding: 48px 20px;
+      background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: 20px; color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 52px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .foot-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px; margin-bottom: 16px;
+    }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 20px; font-weight: 600; }
+    .foot-links a:hover { color: var(--text); }
+
+    @media (max-width: 920px) {
+      .layout { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; }
+      aside { display: none; }
+      .article-card { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gc1" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+              <linearGradient id="gc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#60A5FA"/></linearGradient>
+            </defs>
+            <path d="M124 344 C202 344, 218 168, 294 168 C338 168, 354 226, 396 168" stroke="url(#gc1)" stroke-width="44" stroke-linecap="round"/>
+            <path d="M124 256 C188 256, 232 344, 384 286" stroke="url(#gc2)" stroke-width="36" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Flujo<span class="brand-mx">MX</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="./" class="btn-back">← Volver al inicio</a>
+        <button id="themeToggle" class="btn-icon" type="button" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="guide-hero">
+    <div class="container">
+      <div class="eyebrow">Centro de Ayuda y Manual Oficial</div>
+      <h1>Guía Completa de FlujoMX y Finanzas Fiscales 2026</h1>
+      <p>Aprende a sacarle todo el provecho a cada pantalla de la app y consulta las reglas fiscales esenciales en México (Asalariados 605, RESICO 626, Prestaciones de Ley, Deducciones Personales y CFDI 4.0) explicadas en español claro.</p>
+
+      <div class="controls-row">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input id="guideSearch" class="search-input" type="search" placeholder="Buscar tema (ej. aguinaldo, RESICO, TDC, PPD, D01, XML...)" />
+        </div>
+        <div class="cat-pills" role="tablist" aria-label="Filtrar categoría">
+          <button class="cat-pill active" type="button" data-cat="all">Todo</button>
+          <button class="cat-pill" type="button" data-cat="manual">Manual de la App</button>
+          <button class="cat-pill" type="button" data-cat="fiscal">Guía Fiscal 2026</button>
+          <button class="cat-pill" type="button" data-cat="regimenes">Regímenes</button>
+          <button class="cat-pill" type="button" data-cat="faqs">Casos y Errores SAT</button>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>Aviso importante:</strong> FlujoMX es una herramienta independiente de organización financiera y estimación fiscal con fines informativos basada en LISR, LIVA, LFT y RMF 2026. No es una aplicación oficial ni está afiliada al SAT ni a ninguna entidad gubernamental, y sus cálculos no sustituyen la asesoría de un Contador Público.
+      </div>
+    </div>
+  </section>
+
+  <main class="container layout">
+    <aside aria-label="Índice de la guía">
+      <div class="toc-group">
+        <div class="toc-label">1. Manual de la App</div>
+        <ul class="toc-list">
+          <li><a href="#nav_offline">Navegación y modo offline</a></li>
+          <li><a href="#personal_flow">Nómina, ingresos y gastos</a></li>
+          <li><a href="#debts_savings_cal">Tarjetas, deudas, ahorro y calendario</a></li>
+          <li><a href="#biz_xml_sat">Modo Negocio, XML y Día 17</a></li>
+          <li><a href="#profile_tools">Perfil, nube y privacidad</a></li>
+        </ul>
+      </div>
+      <div class="toc-group">
+        <div class="toc-label">2. Guía Fiscal 2026</div>
+        <ul class="toc-list">
+          <li><a href="#rango_dia17">Rango mensual y Día 17</a></li>
+          <li><a href="#pm_vs_pf">Empresas (PM) vs. PF y Retenciones</a></li>
+          <li><a href="#pue_ppd">PUE vs. PPD y Complemento de Pago</a></li>
+          <li><a href="#formulas">Fórmulas exactas ISR e IVA</a></li>
+          <li><a href="#anual_d01">Deducciones Personales (D01–D10)</a></li>
+          <li><a href="#anual_asalariado">Asalariado (605) y Prestaciones LFT</a></li>
+        </ul>
+      </div>
+      <div class="toc-group">
+        <div class="toc-label">3. Por Régimen</div>
+        <ul class="toc-list">
+          <li><a href="#reg_resico">RESICO Persona Física (626)</a></li>
+          <li><a href="#reg_612">Act. Empresarial y Prof. (612)</a></li>
+          <li><a href="#reg_606">Arrendamiento (606)</a></li>
+          <li><a href="#reg_625">Plataformas Tecnológicas (625)</a></li>
+          <li><a href="#reg_605">Sueldos y Salarios (605)</a></li>
+        </ul>
+      </div>
+      <div class="toc-group">
+        <div class="toc-label">4. Casos y Errores SAT</div>
+        <ul class="toc-list">
+          <li><a href="#faqs_section">11 preguntas frecuentes reales</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="content-col">
+      <div id="emptyState" class="empty-state">
+        No encontramos artículos que coincidan con tu búsqueda. Prueba con otra palabra como <strong>aguinaldo</strong>, <strong>RESICO</strong>, <strong>TDC</strong> o <strong>XML</strong>.
+      </div>
+
+      <!-- SECCIÓN 1: MANUAL DE LA APP -->
+      <section class="section-block" data-section="manual">
+        <div class="section-title-bar">
+          <h2>1. Manual Completo de la App</h2>
+          <p>Cómo funciona cada pantalla, botón y automatización dentro de FlujoMX.</p>
+        </div>
+
+        <article id="nav_offline" class="article-card" data-cat="manual">
+          <span class="article-badge">Inicio · Offline</span>
+          <h3>Navegación general y funcionamiento 100% sin internet</h3>
+          <p>FlujoMX fue diseñada para que puedas registrar un gasto o consultar tu calendario incluso sin señal ni datos móviles. Tus cambios se guardan primero en tu teléfono y se respaldan solos en tu nube cifrada cuando regresa el internet.</p>
+          <ul>
+            <li><strong>Avatar superior izquierdo (Perfil):</strong> abre <strong>Configuración General</strong>, donde encuentras tu cuenta en la nube, tus <strong>Datos fiscales (RFC)</strong>, esta <strong>Guía completa</strong>, <strong>Apariencia</strong> (Claro / Oscuro / Automático), el <strong>Tour guiado interactivo</strong>, <strong>Comentarios con foto</strong> y soporte por correo.</li>
+            <li><strong>Selector superior derecho (▾):</strong> cambia en 1 toque entre <strong>Modo Personal</strong> y <strong>Modo Negocio</strong> sin mezclar nunca tus ingresos ni tus gastos.</li>
+            <li><strong>Barra inferior de 3 pestañas:</strong>
+              <ul>
+                <li><strong>Ingresos:</strong> tu panel de flujo diario (nómina, otros ingresos, ahorro, deudas y categorías de gastos en Personal; o ventas/facturas XML y gastos operativos CFDI en Negocio).</li>
+                <li><strong>Calendario:</strong> vista mensual sincronizada con tus quincenas, fechas de corte y límite de tarjetas, gastos bimestrales, metas de ahorro y recordatorios fiscales.</li>
+                <li><strong>Contabilidad:</strong> en Personal te permite simular tus <strong>Deducciones Anuales (D01–D10)</strong>, consultar tus <strong>Prestaciones de Ley</strong> y cargar XML de nómina; en Negocio calcula tu <strong>ISR e IVA del Día 17</strong> y guarda tus <strong>Acuses PDF</strong>.</li>
+              </ul>
+            </li>
+            <li><strong>Selector de mes (&lsaquo; Mes &rsaquo;):</strong> integrado dentro de tu tarjeta principal para viajar a meses pasados o futuros y revisar cómo cerró cada periodo.</li>
+          </ul>
+        </article>
+
+        <article id="personal_flow" class="article-card" data-cat="manual">
+          <span class="article-badge">Modo Personal</span>
+          <h3>KPI principal, Nómina (fija, diaria o XML), Otros Ingresos y Gastos</h3>
+          <p>En la parte superior de <strong>Ingresos</strong> ves inmediatamente tu salud financiera del periodo: <strong>Superávit Libre</strong> (el dinero que realmente te queda después de apartar gastos, deudas y ahorro), acompañado de tus <strong>Ingresos</strong>, <strong>Costo de Vida</strong> y <strong>Salidas Totales</strong>.</p>
+          <h4>Nómina flexible</h4>
+          <ul>
+            <li><strong>Monto fijo o Por sueldo diario:</strong> al tocar <strong>+ Registrar nómina</strong> eliges si capturas un monto fijo por periodo o tu sueldo diario (la app calcula en automático quincenas reales de 15, 16, 13 o 14 días según el mes). Por defecto se guarda solo para el mes activo, con un botón opcional para <em>Repetir cada mes</em>.</li>
+            <li><strong>Pagos reales y XML de nómina:</strong> puedes registrar un pago real con fecha o subir tu archivo <strong>XML de nómina (Tipo N)</strong>. Cuando subes un XML o registras pagos reales del mes, estos reemplazan el estimado automáticamente sin duplicar tu ingreso.</li>
+            <li><strong>Desplegable de Pago estimado:</strong> si solo tienes un estimado activo, puedes verlo y eliminarlo con un toque cuando lo necesites.</li>
+          </ul>
+          <h4>Otros Ingresos y enlace con tu Negocio</h4>
+          <ul>
+            <li>Registra bonos, comisiones, ventas ocasionales o usa el botón directo <strong>Dinero de mi Negocio</strong> para traer un porcentaje o monto fijo de la utilidad libre de tu Modo Negocio hacia tu flujo personal.</li>
+          </ul>
+          <h4>Gastos esenciales, ocasionales y bimestrales</h4>
+          <ul>
+            <li><strong>Esencial vs. Ocasional:</strong> usa <strong>Esencial</strong> para renta, luz (CFE), agua, internet o despensa; usa <strong>Ocasional</strong> para salidas o compras puntuales (marca <em>1 sola vez</em> para que solo cuente en ese periodo y no se arrastre al mes siguiente).</li>
+            <li><strong>Frecuencia Bimestral (cada 2 meses):</strong> pensada para recibos como <strong>CFE o agua en México</strong>; solo aparece en el Calendario y suma al Costo de Vida en los meses que sí toca recibo.</li>
+            <li><strong>Pagar completo esta quincena:</strong> en gastos mensuales o bimestrales puedes decidir si apartas mitad por quincena o lo liquidas completo en la quincena actual.</li>
+          </ul>
+        </article>
+
+        <article id="debts_savings_cal" class="article-card" data-cat="manual">
+          <span class="article-badge">Control</span>
+          <h3>Tarjetas de Crédito (TDC), Deudas, Ahorro con ojito y Calendario</h3>
+          <ul>
+            <li><strong>Asistente de + Deuda por tipo:</strong> al registrar una deuda eliges primero si es <strong>Tarjeta de Crédito (TDC)</strong>, <strong>Préstamo de nómina</strong>, <strong>Préstamo bancario/app</strong> o <strong>Tienda departamental</strong>. La app solo te muestra los campos que realmente aplican (fecha de corte, fecha límite, 1 exhibición o MSI, CAT y comisión).</li>
+            <li><strong>TDC en mes de corte:</strong> las tarjetas que cortan este mes y vencen el siguiente aparecen en <em>Próximo mes</em> para que las tengas en el radar sin restarlas antes de tiempo.</li>
+            <li><strong>Ajuste automático de fechas (28/30/31):</strong> si tu pago cae en día 31, en febrero o meses de 30 días se ajusta automáticamente al último día del mes para que nunca desaparezca del calendario.</li>
+            <li><strong>Casilla de pagado:</strong> al palomear una cuota pagada se descuenta de tus pendientes y, cuando completas todos los pagos de un crédito a plazos, desaparece sola en meses futuros.</li>
+            <li><strong>Ahorro y Metas con ojito privado:</strong> crea metas (fondo de emergencia, viaje, enganche) que se apartan de tu flujo libre. Incluye un botón de <strong>ojito</strong> para ocultar tu saldo total acumulado si estás en público.</li>
+            <li><strong>Aviso preventivo de Discrepancia Fiscal (Art. 91 LISR):</strong> si tus pagos mensuales a tarjetas y deudas superan tus ingresos declarados del mes, FlujoMX te muestra un aviso discreto para que lo tengas presente.</li>
+          </ul>
+        </article>
+
+        <article id="biz_xml_sat" class="article-card" data-cat="manual">
+          <span class="article-badge">Modo Negocio</span>
+          <h3>Facturas XML (CFDI 4.0), Proveedores, Acuses PDF y Cierre del Día 17</h3>
+          <p>En <strong>Modo Negocio</strong> ves tu <strong>Utilidad Neta Real</strong> arriba y el desglose de <strong>Cobrado</strong>, <strong>Gastos</strong> e <strong>Impuestos estimados</strong> abajo, además de tu medidor del límite anual de RESICO ($3.5M MXN/año).</p>
+          <ul>
+            <li><strong>Subir XML individuales o archivos .ZIP del SAT:</strong> todos los XML se leen directamente en tu dispositivo.
+              <ul>
+                <li><strong>Enrutamiento inteligente:</strong> si subes un XML de Nómina o deducción personal (<code>D01–D10</code>) estando en Negocio, la app lo envía solo a Personal; y si subes una factura de negocio estando en Personal, la envía a Negocio.</li>
+                <li><strong>Auto-clasificación por RFC y UsoCFDI:</strong> separa tus facturas emitidas (ingresos) de compras/proveedores (<code>G01</code>), equipo (<code>I04</code>) y gastos operativos (<code>G03</code>), y detecta comprobantes <code>S01</code> no deducibles.</li>
+                <li><strong>Sustitución automática (TipoRelacion 04):</strong> al subir una factura corregida que sustituye un UUID anterior, reemplaza la vieja automáticamente sin duplicar ingresos.</li>
+                <li><strong>Facturas Globales y REPs (Tipo P):</strong> ubica cada cobro o pago en el mes real en que ocurrió el flujo de efectivo y desglosa bases por tasa (<code>16%</code>, <code>8%</code>, <code>0%</code>, <code>Exento</code>).</li>
+                <li><strong>Divisa extranjera (USD → MXN):</strong> convierte automáticamente los CFDI 4.0 y REP 2.0 en dólares usando <code>TipoCambio</code> / <code>TipoCambioP</code> / <code>EquivalenciaDR</code>.</li>
+              </ul>
+            </li>
+            <li><strong>Acuses PDF del SAT:</strong> en <strong>Contabilidad → Subir acuse PDF</strong> puedes cargar tus acuses de declaraciones presentadas para fijar el saldo oficial del mes y arrastrar tu <strong>IVA a favor</strong> al mes siguiente.</li>
+            <li><strong>Reportes mensual y anual:</strong> exporta tu resumen ordenado con ingresos, gastos, impuestos y bases de IVA listo para compartir con tu contador.</li>
+          </ul>
+        </article>
+
+        <article id="profile_tools" class="article-card" data-cat="manual">
+          <span class="article-badge">Perfil y Privacidad</span>
+          <h3>Configuración General, Respaldo cifrado y Eliminación de cuenta</h3>
+          <ul>
+            <li><strong>Datos fiscales:</strong> guarda tu <strong>RFC</strong> (para auto-clasificar tus XML) y tu régimen (<code>626 RESICO</code> y <code>605 Asalariado</code> completos para 2026; <code>612</code>, <code>606</code> y <code>625</code> en versión Beta orientativa).</li>
+            <li><strong>Cuenta en la nube:</strong> inicia sesión con correo y contraseña o con Google para respaldar y sincronizar tu bóveda cifrada. Al cerrar sesión o cambiar de cuenta, la app limpia por completo los datos locales para evitar mezclas entre usuarios.</li>
+            <li><strong>Comentarios con foto y Soporte:</strong> puedes reportar errores adjuntando una captura desde Perfil o escribir directamente a <a href="mailto:flujomx.app@gmail.com" style="color:var(--primary);font-weight:700;">flujomx.app@gmail.com</a>.</li>
+            <li><strong>Control total de tus datos:</strong> puedes borrar tu respaldo en la nube o eliminar definitivamente tu cuenta y todos tus datos desde Perfil o desde nuestra <a href="./eliminar-cuenta.html" style="color:var(--primary);font-weight:700;">página de eliminación de cuenta</a>.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- SECCIÓN 2: GUÍA FISCAL 2026 -->
+      <section class="section-block" data-section="fiscal">
+        <div class="section-title-bar">
+          <h2>2. Guía Fiscal México 2026</h2>
+          <p>Reglas clave de LISR, LIVA, LFT y RMF 2026 aplicadas a tu día a día.</p>
+        </div>
+
+        <article id="rango_dia17" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Declaración Mensual</span>
+          <h3>Rango de fechas del mes y cierre del Día 17</h3>
+          <ol>
+            <li><strong>Rango de fechas SAT:</strong> cada declaración mensual cuenta únicamente lo cobrado y pagado del <strong>día 1 al último día de ese mes</strong>. La fecha límite para declarar es el <strong>día 17 del mes siguiente</strong> (y el SAT permite regularizar hasta <strong>5 años atrás</strong> conforme al Art. 22 CFF).</li>
+            <li><strong>Durante el mes:</strong> sube tus XML de ingresos, gastos y Complementos de Pago (REP) para que FlujoMX prepare tu estimación de ISR e IVA en tiempo real. Recomendamos siempre validarla con un <strong>Contador Público</strong>.</li>
+            <li><strong>Al declarar (Día 17):</strong> paga tu Línea de Captura en el banco (si resultó cantidad a pagar) y sube a FlujoMX el <strong>Acuse de Recibo de la Declaración del SAT</strong> (el PDF con el desglose de ISR/IVA o saldo a favor — no el recibo del banco). Ese acuse fija tu cifra oficial sin duplicar XML anteriores.</li>
+          </ol>
+        </article>
+
+        <article id="pm_vs_pf" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Leyes · Retenciones</span>
+          <h3>Empresas (Persona Moral) vs. Público General (Persona Física) y Retenciones</h3>
+          <p>Una <strong>retención</strong> no es un impuesto adicional: es un <strong>anticipo</strong> que tu cliente empresa le entrega al SAT a tu nombre, y que tú restas al presentar tu declaración del Día 17.</p>
+          <ul>
+            <li><strong>Ventas a Público General / Persona Física (PF):</strong> nunca te retienen ISR ni IVA (<strong>$0</strong> de retención). Tú cobras el 16% de IVA completo (si tu actividad es gravada) y lo declaras.</li>
+            <li><strong>RESICO PF (626) → Empresa (PM):</strong> por <strong>Art. 113-J LISR</strong>, la empresa siempre te retiene <strong>1.25% de ISR</strong>. Si le prestas servicios o rentas con IVA 16%, además retiene <strong>2/3 del IVA (10.6667%)</strong> por <strong>Art. 1-A LIVA</strong>. Si vendes bienes/productos, la retención de IVA es <strong>0%</strong>.</li>
+            <li><strong>Act. Empresarial (612) o Arrendamiento (606) → Empresa (PM):</strong> en servicios profesionales o rentas a PM aplica <strong>10% de ISR</strong> (Art. 106/116 LISR) + <strong>2/3 de IVA</strong> (si causa IVA 16%). En venta de bienes es <strong>0%</strong>.</li>
+          </ul>
+        </article>
+
+        <article id="pue_ppd" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Flujo de Efectivo</span>
+          <h3>PUE vs. PPD y Complemento de Pago (REP 2.0)</h3>
+          <p>En los regímenes de Persona Física, los impuestos se calculan sobre <strong>flujo de efectivo</strong>: solo cuentan ingresos <strong>efectivamente cobrados</strong> y gastos <strong>efectivamente pagados</strong> dentro del mes calendario.</p>
+          <ul>
+            <li><strong>PUE (Pago en Una Sola Exhibición):</strong> se usa cuando ya te pagaron o te liquidarán dentro del mismo mes calendario. Entra a tu cálculo fiscal en el mes de emisión.</li>
+            <li><strong>PPD (Pago en Parcialidades o Diferido):</strong> se usa cuando emites la factura pero te pagarán después (por ejemplo, facturas el 30 de noviembre y te depositan el 15 de diciembre). En noviembre suma <strong>$0</strong>; cuando recibes el depósito en diciembre emites el <strong>Complemento de Pago (REP)</strong> y ese ingreso entra a tu declaración de diciembre (que presentas antes del 17 de enero).</li>
+          </ul>
+        </article>
+
+        <article id="formulas" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Fórmulas</span>
+          <h3>Fórmulas exactas del Día 17 (ISR e IVA)</h3>
+          <div class="formula-box">
+            <div>
+              <div class="formula-line">ISR Neto a Pagar = ISR Causado − Retenciones de ISR</div>
+              <p style="margin:6px 0 0;font-size:13px;">Si tus retenciones de ISR superan tu ISR causado (muy común en RESICO facturando a empresas al 1.00% vs 1.25% retenido), tu ISR a pagar del mes es <strong>$0.00</strong> y la diferencia queda a tu favor.</p>
+            </div>
+            <div style="border-top:1px solid var(--border);padding-top:12px;">
+              <div class="formula-line">IVA Neto a Pagar = IVA Cobrado (16%) − IVA Retenido − IVA Acreditable (Gastos CFDI)</div>
+              <p style="margin:6px 0 0;font-size:13px;">Si el resultado es negativo, no pagas IVA ese mes y generas <strong>IVA a favor</strong> que puedes acreditar en meses siguientes.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="anual_d01" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Declaración Anual</span>
+          <h3>Deducciones Personales (D01–D10) y Topes SAT 2026</h3>
+          <p>Por <strong>Art. 151 LISR</strong>, en tu Declaración Anual de abril puedes deducir gastos personales siempre que estén pagados con <strong>tarjeta, transferencia o cheque</strong> (nunca efectivo) y facturados a tu RFC:</p>
+          <ul>
+            <li><strong>D01:</strong> Honorarios médicos, dentales, psicología, nutrición, hospitalarios y <strong>lentes ópticos graduados</strong> (lentes con tope de <strong>$2,500/año</strong>, Art. 264 RLISR).</li>
+            <li><strong>D02 / D07:</strong> Gastos médicos por incapacidad (<code>D02</code>) y <strong>Primas de seguros de gastos médicos mayores — GMM</strong> (<code>D07</code>, sin tope de $2,500).</li>
+            <li><strong>D03 / D04 / D05:</strong> Gastos funerarios (<code>D03</code>, tope 1 UMA anual), donativos autorizados (<code>D04</code>, tope 7% de ingresos acumulables) e intereses reales de crédito hipotecario (<code>D05</code>, Infonavit o banco).</li>
+            <li><strong>D06 / D08 / D10:</strong> Aportaciones voluntarias Afore o PPR (<code>D06</code>, tope propio del 10% o 5 UMAs), transporte escolar obligatorio (<code>D08</code>) y colegiaturas (<code>D10</code>, estímulo aparte con Complemento IEDU).</li>
+          </ul>
+          <div class="law-note"><strong>Tope general 2026:</strong> el menor entre el 15% de tus ingresos anuales o 5 UMAs anuales (<strong>$213,973.20 MXN</strong> con UMA 2026 de $117.31/día). <code>D06</code> Afore/PPR y <code>D10</code> Colegiaturas se calculan con topes independientes.</div>
+        </article>
+
+        <article id="anual_asalariado" class="article-card" data-cat="fiscal">
+          <span class="article-badge green">Asalariado 605 · Prestaciones LFT</span>
+          <h3>Guía completa de Asalariado (605), Prestaciones de Ley y Devolución en Abril</h3>
+          <p>Como <strong>Asalariado (Clave 605)</strong>, tu patrón te retiene ISR en cada recibo de nómina. No declaras cada mes: tu declaración es <strong>Anual en abril</strong> y ahí puedes recuperar saldo a favor con tus deducciones personales.</p>
+          <h4>Salario Mínimo, Subsidio y Prestaciones de Ley (LFT 2026)</h4>
+          <ul>
+            <li><strong>Salario Mínimo y Subsidio 2026:</strong> por Art. 96 último párrafo LISR, quien gana hasta 1 SMG 2026 (<strong>$315.04/día</strong>) tiene <strong>$0 ISR</strong>. El Subsidio al Empleo 2026 aplica hasta $535.65/mes para ingresos brutos ≤ $11,492.66/mes.</li>
+            <li><strong>Aguinaldo (Art. 87 LFT):</strong> mínimo 15 días de salario al año (o proporcional a los días trabajados si ingresaste durante el año). Exento de ISR hasta <strong>30 UMAs ($3,519.30 MXN)</strong>.</li>
+            <li><strong>Prima Vacacional y Vacaciones Dignas (Art. 76 y 80 LFT):</strong> mínimo 25% sobre tus días de vacaciones (12 días en el 1.er año, 14 en el 2.º, 16 en el 3.º, etc.). Exenta de ISR hasta <strong>15 UMAs anuales ($1,759.65 MXN)</strong>. En FlujoMX puedes elegir entre cálculo <strong>Art. 174 RLISR</strong> (tasa efectiva, más común) o <strong>Art. 96 LISR</strong> (tabla mensual).</li>
+            <li><strong>Colegiaturas (D10 · Decreto vigente):</strong> topes anuales por alumno: Preescolar <strong>$14,200</strong>, Primaria <strong>$12,900</strong>, Secundaria <strong>$19,900</strong>, Prof. técnico <strong>$17,100</strong> y Bachillerato <strong>$24,500</strong> (exige Complemento IEDU). Universidades privadas, inscripciones, libros y uniformes <strong>no</strong> son deducibles.</li>
+          </ul>
+          <h4>Paso a paso para tu Declaración Anual en abril</h4>
+          <ol>
+            <li>Entra a <code>sat.gob.mx</code> → <em>Declaraciones → Presenta tu Declaración Anual de personas físicas</em> con RFC + Contraseña o e.firma.</li>
+            <li>Revisa que estén precargados tus ingresos de nómina y tus facturas <strong>D01–D10</strong> del año anterior.</li>
+            <li>Si resulta <strong>Saldo a Favor</strong>, selecciona <strong>Devolución</strong> y verifica tu <strong>CLABE a 18 dígitos</strong> a tu nombre (hasta $10,000 pasa con contraseña; arriba de $10,000–$150,000 con CLABE precargada o e.firma).</li>
+            <li>Envía la declaración y descarga tu Acuse de recibo.</li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- SECCIÓN 3: REGÍMENES FISCALES -->
+      <section class="section-block" data-section="regimenes">
+        <div class="section-title-bar">
+          <h2>3. Regímenes Fiscales en México 2026</h2>
+          <p>Tasas, tablas de ISR, reglas de IVA y retenciones de los 5 regímenes de Persona Física.</p>
+        </div>
+
+        <article id="reg_resico" class="article-card" data-cat="regimenes">
+          <span class="article-badge">Clave 626 · Verificado 2026</span>
+          <h3>RESICO Persona Física (Régimen Simplificado de Confianza)</h3>
+          <div class="law-note">Art. 113-E y 113-J LISR · Regla 3.13.7 RMF · Tope anual: $3,500,000 MXN</div>
+          <p>El régimen más sencillo y con las tasas de ISR más bajas de México. Es 100% compatible con Asalariado (605). Por Regla 3.13.7 RMF tus declaraciones mensuales ya son definitivas.</p>
+          <h4>Tasa mensual directa de ISR sobre ingresos cobrados sin IVA (gastos no reducen ISR)</h4>
+          <table>
+            <thead><tr><th>Ingresos cobrados en el mes (sin IVA)</th><th>Tasa ISR</th></tr></thead>
+            <tbody>
+              <tr><td>Hasta $25,000.00</td><td><strong>1.00%</strong></td></tr>
+              <tr><td>Hasta $50,000.00</td><td><strong>1.10%</strong></td></tr>
+              <tr><td>Hasta $83,333.33</td><td><strong>1.50%</strong></td></tr>
+              <tr><td>Hasta $208,333.33</td><td><strong>2.00%</strong></td></tr>
+              <tr><td>Hasta $291,666.67</td><td><strong>2.50%</strong></td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>IVA acreditable:</strong> tus gastos con factura CFDI (gasolina pagada con tarjeta, internet, plan móvil, equipo, proveedores) <strong>sí acreditan el 16% de IVA</strong>. Gasolina en efectivo o gastos mayores a $2,000 en efectivo no acreditan IVA (Art. 27-III LISR).</li>
+            <li><strong>Retenciones:</strong> facturando a Empresa (PM): <strong>1.25% ISR</strong> siempre + <strong>2/3 IVA (10.67%)</strong> solo en servicios/rentas. A Público General/PF: <strong>0%</strong>.</li>
+          </ul>
+        </article>
+
+        <article id="reg_612" class="article-card" data-cat="regimenes">
+          <span class="article-badge">Clave 612 · Beta orientativa</span>
+          <h3>Actividad Empresarial y Profesional</h3>
+          <div class="law-note">Art. 100–110 LISR · Anexo 8 RMF 2026</div>
+          <p>Ideal si tienes gastos deducibles elevados, superas los $3.5M MXN al año o eres socio de una empresa. En el SAT los pagos provisionales de 612 son acumulativos de enero al mes (Art. 106 LISR); FlujoMX muestra una referencia mensual para validar con tu contador.</p>
+          <table>
+            <thead><tr><th>Utilidad mensual (Ingresos − Gastos CFDI)</th><th>Tasa marginal aprox.</th></tr></thead>
+            <tbody>
+              <tr><td>$0.01 – $844.59</td><td><strong>1.92%</strong></td></tr>
+              <tr><td>$844.60 – $7,168.51</td><td><strong>6.40%</strong></td></tr>
+              <tr><td>$7,168.52 – $12,598.02</td><td><strong>10.88%</strong></td></tr>
+              <tr><td>$12,598.03 – $14,644.64</td><td><strong>16.00%</strong></td></tr>
+              <tr><td>$14,644.65 – $17,533.64</td><td><strong>17.92%</strong></td></tr>
+              <tr><td>$17,533.65 – $35,362.83</td><td><strong>21.36%</strong></td></tr>
+              <tr><td>Más de $35,362.83</td><td><strong>23.52% a 35.00%</strong></td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>Gastos:</strong> tus CFDI deducibles acreditan el 16% de IVA <strong>y además</strong> disminuyen tu base de ISR.</li>
+            <li><strong>Retenciones:</strong> servicios profesionales a Empresa (PM): 10% ISR + 2/3 IVA. Comercio/bienes o clientes PF: 0%.</li>
+          </ul>
+        </article>
+
+        <article id="reg_606" class="article-card" data-cat="regimenes">
+          <span class="article-badge">Clave 606 · Beta orientativa</span>
+          <h3>Arrendamiento de Inmuebles</h3>
+          <div class="law-note">Art. 114–118 LISR · Art. 20 Fracc. II LIVA</div>
+          <p>Para quienes rentan casas, departamentos, oficinas o locales comerciales. Puedes elegir entre <strong>Deducción Ciega del 35%</strong> (sin comprobar gastos) o deducir gastos reales con CFDI + predial.</p>
+          <table>
+            <thead><tr><th>Tipo de inmueble</th><th>Tratamiento de IVA</th></tr></thead>
+            <tbody>
+              <tr><td>Casa-habitación sin amueblar</td><td><strong>Exenta de IVA (0%)</strong></td></tr>
+              <tr><td>Local comercial / Oficina / Casa amueblada</td><td><strong>IVA 16%</strong></td></tr>
+              <tr><td>Deducción ciega opcional en ISR</td><td><strong>35% automático</strong></td></tr>
+            </tbody>
+          </table>
+          <p><strong>Retenciones:</strong> si tu inquilino es Empresa (PM), retiene 10% ISR (siempre) + 2/3 de IVA (solo si la renta causa IVA 16%). Si es Persona Física: 0%.</p>
+        </article>
+
+        <article id="reg_625" class="article-card" data-cat="regimenes">
+          <span class="article-badge">Clave 625 · Beta orientativa</span>
+          <h3>Plataformas Tecnológicas</h3>
+          <div class="law-note">Art. 113-A LISR · Art. 18-J LIVA</div>
+          <p>Para ingresos cobrados mediante apps como Uber, DiDi, Rappi, Airbnb, Mercado Libre o Amazon. La plataforma te retiene directamente ISR + 8% de IVA (asegúrate de tener tu RFC cargado en la app; sin RFC retienen 20% ISR + 16% IVA).</p>
+          <table>
+            <thead><tr><th>Actividad</th><th>Retención directa de la plataforma</th></tr></thead>
+            <tbody>
+              <tr><td>Venta de bienes / Comercio</td><td><strong>1.0% ISR + 8% IVA</strong></td></tr>
+              <tr><td>Transporte terrestre y entregas</td><td><strong>2.1% ISR + 8% IVA</strong></td></tr>
+              <tr><td>Servicios de hospedaje</td><td><strong>4.0% ISR + 8% IVA</strong></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article id="reg_605" class="article-card" data-cat="regimenes">
+          <span class="article-badge">Clave 605 · Verificado 2026</span>
+          <h3>Sueldos y Salarios (Asalariado)</h3>
+          <div class="law-note">Art. 94, 151 y 152 LISR · Art. 264 RLISR · Decreto Colegiaturas</div>
+          <p>Tu patrón retiene el ISR en cada nómina. En abril presentas tu Declaración Anual para aplicar deducciones personales y recuperar saldo a favor.</p>
+          <table>
+            <thead><tr><th>Concepto deducible (nunca en efectivo)</th><th>Tope oficial 2026</th></tr></thead>
+            <tbody>
+              <tr><td>Tope general (D01–D05, D07–D09)</td><td><strong>Menor entre 15% o $213,973.20</strong></td></tr>
+              <tr><td>Lentes ópticos graduados (D01)</td><td><strong>Hasta $2,500 / año</strong></td></tr>
+              <tr><td>Seguro de Gastos Médicos GMM (D07)</td><td><strong>Dentro del tope general</strong></td></tr>
+              <tr><td>Aportaciones Afore / PPR (D06)</td><td><strong>Tope propio: 10% o 5 UMAs</strong></td></tr>
+              <tr><td>Colegiatura Preescolar / Primaria</td><td><strong>$14,200 / $12,900</strong></td></tr>
+              <tr><td>Colegiatura Secundaria / Bachillerato</td><td><strong>$19,900 / $24,500</strong></td></tr>
+              <tr><td>Universidades privadas / Inscripciones</td><td><strong>No deducible ($0)</strong></td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- SECCIÓN 4: FAQS REALES -->
+      <section id="faqs_section" class="section-block" data-section="faqs">
+        <div class="section-title-bar">
+          <h2>4. Casos Prácticos y Errores Comunes del SAT</h2>
+          <p>Soluciones paso a paso a los problemas más frecuentes al facturar y declarar en México.</p>
+        </div>
+
+        <div class="faq-card open" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Error SAT 4.0</span>
+              <div class="faq-btn-title">Error al facturar: «El valor del campo Importe que corresponde a Retención no se encuentra entre el límite inferior y superior permitido»</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p>Es uno de los errores más comunes en <strong>CFDI 4.0</strong> (validación <code>CFDI40179</code>), sobre todo en RESICO facturando a Persona Moral o después de guardar un borrador.</p>
+            <h4>Por qué ocurre</h4>
+            <ul>
+              <li><strong>Tasa mal escrita:</strong> el portal exige decimal exacto de 6 dígitos, nunca porcentaje: ISR RESICO (1.25%) = <code>0.012500</code>, IVA 2/3 partes (10.6667%) = <code>0.106667</code>, ISR Honorarios 612 (10%) = <code>0.100000</code>.</li>
+              <li><strong>Desajuste al guardar borrador o aplicar descuento:</strong> al reabrir en Vista previa el portal puede redondear por 1 centavo o no recalcular la retención sobre <code>Importe − Descuento</code>.</li>
+            </ul>
+            <h4>Cómo solucionarlo en 1 minuto</h4>
+            <ol>
+              <li>Edita el concepto → <strong>Impuestos → Retenciones</strong> y revisa los 6 decimales exactos.</li>
+              <li>Si ya estaba bien escrita, borra el concepto y vuélvelo a agregar sin editar a mano el importe de retención.</li>
+              <li>Da clic en <strong>Vista previa / Sellar</strong> directo sin presionar <em>Guardar borrador</em> antes.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Factura Global / Clientes</span>
+              <div class="faq-btn-title">Me equivoqué de tasa de IVA (puse 0% o Exento en lugar de 16%) en un mes pasado, ¿cómo lo corrijo?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p><strong>Sí se puede corregir</strong> (Art. 29-A CFF y Reglas 2.7.1.21 / 2.7.1.47 RMF):</p>
+            <h4>Caso A — Factura Global del mes inmediato anterior (antes del día 17)</h4>
+            <ol>
+              <li>En RESICO PF las facturas globales se pueden cancelar hasta el <strong>día 17 del mes siguiente</strong>.</li>
+              <li>Emite la nueva Factura Global al <code>16%</code> indicando en <code>Información Global</code> el mes y año originales, relacionando el UUID viejo con <strong>TipoRelacion <code>04</code></strong>.</li>
+              <li>Cancela la errónea con <strong>Motivo <code>01</code></strong> pegando el nuevo UUID y revisa el precargado en 24–72 hrs.</li>
+            </ol>
+            <h4>Caso B — Facturas a clientes de un mes YA declarado</h4>
+            <ol>
+              <li>Emite las nuevas facturas con IVA 16% relacionando cada UUID anterior con <strong>TipoRelacion <code>04</code></strong>.</li>
+              <li>Cancela las anteriores con <strong>Motivo <code>01</code></strong> (el cliente tiene 3 días hábiles para aceptar en Buzón Tributario).</li>
+              <li>Presenta <strong>Declaración Complementaria</strong> de aquel mes para enterar la diferencia de IVA (+ actualización y recargos, Art. 17-A y 21 CFF).</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Devolución · FED</span>
+              <div class="faq-btn-title">Tengo saldo a favor de IVA o ISR, ¿cómo lo cobro o cuándo conviene acreditarlo?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <h4>1. Saldo a favor de IVA (Art. 6 LIVA)</h4>
+            <ul>
+              <li><strong>Acreditarlo en meses siguientes (recomendado para montos chicos/medianos):</strong> lo restas en la casilla <em>«Acreditamiento del saldo a favor de periodos anteriores»</em> cuando te salga IVA a pagar, sin trámites extra.</li>
+              <li><strong>Pedir devolución vía FED:</strong> en <code>sat.gob.mx → Devoluciones y compensaciones</code>. Requiere e.firma vigente, Buzón Tributario activo, Opinión 32-D positiva, estado de cuenta con RFC y CLABE (&lt;2 meses) y comprobantes de pago. Plazo legal: hasta 40 días hábiles (Art. 22 CFF).</li>
+            </ul>
+            <h4>2. Saldo a favor de ISR</h4>
+            <ul>
+              <li><strong>Asalariados (605) / 612:</strong> entra por Devolución Automática en la Declaración Anual de abril (5–15 días hábiles).</li>
+              <li><strong>RESICO PF (626):</strong> el saldo a favor mensual (ej. retención 1.25% vs tasa 1.00%) se solicita mediante FED con e.firma y CLABE.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Bancos y Seguros</span>
+              <div class="faq-btn-title">¿Qué depósitos en mi banco NO son ingreso de negocio ni se facturan?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <ul>
+              <li><strong>Indemnización de aseguradora por daños a un bien:</strong> por Art. 93 frac. XXI LISR está exenta de ISR y no es objeto de IVA (Art. 1 LIVA), por lo que <strong>no se emite CFDI</strong> (salvo pérdida total con entrega de salvamento, a validar con contador).</li>
+              <li><strong>Traspasos entre tus propias cuentas bancarias:</strong> nunca son ingreso; conserva ambos estados de cuenta con el mismo titular/RFC.</li>
+              <li><strong>Préstamos recibidos:</strong> no son ingreso si cuentas con contrato/pagaré y transferencias de recepción y pago (si superan $600,000 en el año deben informarse en la anual, Art. 90 LISR).</li>
+            </ul>
+            <p>Guarda siempre la evidencia (póliza, carta finiquito, contratos o estados de cuenta) contra Discrepancia Fiscal.</p>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">CFDI 4.0</span>
+              <div class="faq-btn-title">¿Qué es el CFDI Global Mensual y cómo se llena exactamente?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p>Es una sola factura de ingreso que concentra todas tus ventas/servicios del mes a clientes que <strong>no pidieron factura individual</strong> (Art. 29-A frac. IV CFF y Regla 2.7.1.21 RMF).</p>
+            <ul>
+              <li><strong>RFC Receptor:</strong> <code>XAXX010101000</code> · <strong>Nombre:</strong> <code>PUBLICO EN GENERAL</code> (mayúsculas, sin acentos).</li>
+              <li><strong>Régimen Receptor:</strong> <code>616</code> · <strong>Uso CFDI:</strong> <code>S01</code> · <strong>CP Receptor:</strong> tu mismo CP fiscal.</li>
+              <li><strong>Información Global:</strong> Periodicidad <code>04 - Mensual</code>, Mes y Año exactos de las ventas.</li>
+              <li><strong>Conceptos:</strong> ClaveProdServ <code>01010101</code>, ClaveUnidad <code>ACT</code>, descripción <code>Venta</code> y el IVA correspondiente.</li>
+              <li><strong>Método de Pago:</strong> siempre <code>PUE</code> · <strong>Retenciones:</strong> <code>$0</code>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">PPD + REP</span>
+              <div class="faq-btn-title">Olvidé facturar un pago del mes pasado, ¿cómo lo facturo hoy para que caiga en el mes correcto?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p>Si la emites hoy como <code>PUE</code>, el SAT la mandará al mes actual. La solución limpia es usar <strong>PPD + Complemento de Pago (REP 2.0)</strong>:</p>
+            <ol>
+              <li>Emite hoy la factura con <strong>Método de Pago <code>PPD</code></strong> y <strong>Forma de Pago <code>99</code> (Por definir)</strong>.</li>
+              <li>Emite enseguida el <strong>Complemento de Pago (Tipo <code>P</code>)</strong> relacionándola y captura en <strong><code>FechaPago</code> la fecha real en que recibiste el depósito</strong> del mes pasado.</li>
+              <li>El SAT (y FlujoMX) acumula el ingreso y el IVA en el mes de <code>FechaPago</code>. Espera 24–72 hrs para ver el precargado actualizado.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Retenciones</span>
+              <div class="faq-btn-title">En RESICO PF: ¿qué retenciones aplican en comercio vs. servicios a una Persona Moral (incluyendo fines no lucrativos 603)?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <ul>
+              <li><strong>Retención de ISR (1.25% · <code>0.012500</code>) — SIEMPRE a Personas Morales:</strong> por Art. 113-J y Art. 86 LISR, toda PM —incluyendo Régimen <code>603</code> (A.C., fundaciones, escuelas)— retiene 1.25% de ISR sobre el subtotal, en comercio y en servicios.</li>
+              <li><strong>Retención de IVA (2/3 partes · <code>0.106667</code>):</strong> aplica en <strong>servicios profesionales, rentas o comisiones</strong> a PM. En <strong>comercio/venta de bienes</strong> a PM <strong>NO lleva retención de IVA ($0)</strong>.</li>
+              <li><strong>Clientes Persona Física / Público General:</strong> siempre <code>$0</code> en ISR e IVA retenidos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Art. 91 LISR</span>
+              <div class="faq-btn-title">¿Qué pasa si pago más en mi Tarjeta de Crédito de lo que declaro al mes? (Discrepancia Fiscal)</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p>Por <strong>Art. 91 LISR</strong>, existe Discrepancia Fiscal cuando tus erogaciones anuales —incluyendo los <strong>pagos a tarjetas de crédito</strong>— superan tus ingresos declarados del año.</p>
+            <ul>
+              <li>Los bancos reportan pagos a tarjetas de crédito y depósitos en efectivo mayores a <strong>$15,000/mes</strong> (Art. 55 frac. IV LISR).</li>
+              <li>El SAT tiene hasta 5 años para enviar carta invitación o revisión.</li>
+              <li><strong>Soluciones limpias:</strong> facturar tus servicios en RESICO (ISR 1%–1.1%) o estar dado de alta en Nómina (605), que es 100% compatible con RESICO (626).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Atrasados</span>
+              <div class="faq-btn-title">¿Puedo presentar varios meses atrasados el mismo día o debo esperar entre uno y otro?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <ul>
+              <li><strong>RESICO PF (626) — Mensual independiente:</strong> sí puedes presentar varios meses el mismo día en orden cronológico estricto (si en uno salió IVA a favor, envía ese primero para tener el acuse y acreditarlo en el siguiente).</li>
+              <li><strong>Actividad Empresarial (612) — Acumulativo:</strong> si un mes sale a pagar, paga su Línea de Captura y espera 24–72 hrs hábiles antes de presentar el siguiente para que se precargue el pago anterior.</li>
+              <li>Si te regularizas antes de recibir requerimiento del SAT, aplica <strong>cumplimiento espontáneo sin multa</strong> (Art. 73 CFF), pagando solo actualización y recargos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Salud · IVA Exento</span>
+              <div class="faq-btn-title">Servicios de salud (médicos, dentistas vs. laboratorios, QFB, psicólogos): ¿quién exenta IVA?</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <p>Por Art. 15 frac. XIV LIVA y Art. 41 RLIVA:</p>
+            <ul>
+              <li><strong>SÍ exentan IVA:</strong> servicios profesionales de medicina que requieran <strong>título de médico</strong> (médico cirujano/especialista, médico veterinario o cirujano dentista) prestados por Persona Física o Sociedad Civil.</li>
+              <li><strong>SÍ causan 16% de IVA:</strong> laboratorios clínicos operados por QFB, Químico Clínico o Biólogo, así como servicios que no requieren título de médico (nutriólogos, fisioterapeutas, cosmetología).</li>
+              <li><strong>Regla de gastos (Art. 5 frac. V LIVA):</strong> si tus ingresos son 100% Exentos de IVA, no acreditas el IVA de tus gastos. Si cobras 16% o Tasa 0%, sí lo acreditas.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="faqs">
+          <button class="faq-btn" type="button">
+            <div>
+              <span class="article-badge">Día a día</span>
+              <div class="faq-btn-title">Dudas rápidas: signo «!» rojo en el SAT, botón VER DETALLE en $0, facturas S01 y farmacias en D01</div>
+            </div>
+            <span class="faq-chev">▾</span>
+          </button>
+          <div class="faq-body">
+            <ul>
+              <li><strong>Signo <code>!</code> rojo y <code>VER DETALLE</code> en <code>$0</code>:</strong> abre <em>Monto por detallar</em> para asignar tu actividad y abre/cierra <code>VER DETALLE</code> de retenciones aunque sea <code>$0</code> para quitar el candado.</li>
+              <li><strong>Factura con Uso CFDI <code>S01</code> (Sin efectos fiscales):</strong> es solo informativa; no deduce ISR ni acredita IVA. Si era gasto de negocio, pide refacturación con <code>G03</code> o <code>G01</code>.</li>
+              <li><strong>Medicamentos en farmacia con <code>D01</code> (Asalariado):</strong> por Art. 151 frac. I LISR, las medicinas de farmacia <strong>no son deducibles</strong> en la anual (solo deducen si vienen dentro de una factura de hospital/clínica). FlujoMX los filtra automáticamente.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-top">
+        <div class="brand" style="font-size:16px;">Flujo<span class="brand-mx">MX</span></div>
+        <div class="foot-links">
+          <a href="./">Inicio</a>
+          <a href="./privacidad.html">Política de privacidad</a>
+          <a href="./eliminar-cuenta.html">Eliminar cuenta</a>
+          <a href="mailto:flujomx.app@gmail.com">flujomx.app@gmail.com</a>
+        </div>
+      </div>
+      <p style="max-width:820px;line-height:1.6;">
+        Aviso importante: FlujoMX es una herramienta independiente de finanzas personales y estimación fiscal con fines informativos para México. No es una aplicación oficial ni está afiliada al SAT ni a ninguna institución gubernamental o bancaria.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Acordeón FAQ
+    document.querySelectorAll(".faq-btn").forEach(btn => {
+      btn.addEventListener("click", () => btn.parentElement.classList.toggle("open"));
+    });
+
+    // Filtro por categoría y búsqueda en vivo
+    let activeCat = "all";
+    const searchInput = document.getElementById("guideSearch");
+    const items = [...document.querySelectorAll(".article-card, .faq-card")];
+    const sections = [...document.querySelectorAll(".section-block")];
+    const emptyEl = document.getElementById("emptyState");
+
+    function applyFilter() {
+      const q = (searchInput.value || "").trim().toLowerCase();
+      let visibleCount = 0;
+      items.forEach(el => {
+        const catOk = activeCat === "all" || el.dataset.cat === activeCat;
+        const txtOk = !q || el.textContent.toLowerCase().includes(q);
+        const show = catOk && txtOk;
+        el.style.display = show ? "" : "none";
+        if (show) {
+          visibleCount++;
+          if (q && el.classList.contains("faq-card")) el.classList.add("open");
+        }
+      });
+      sections.forEach(sec => {
+        const hasVisible = [...sec.querySelectorAll(".article-card, .faq-card")].some(el => el.style.display !== "none");
+        sec.style.display = hasVisible ? "" : "none";
+      });
+      emptyEl.style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    document.querySelectorAll(".cat-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".cat-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        activeCat = pill.dataset.cat;
+        applyFilter();
+      });
+    });
+    searchInput.addEventListener("input", applyFilter);
+
+    // Toggle claro/oscuro
+    const themeBtn = document.getElementById("themeToggle");
+    themeBtn.addEventListener("click", () => {
+      const root = document.documentElement;
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
+    });
+  </script>
+</body>
+</html>

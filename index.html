@@ -494,6 +494,7 @@
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#funciones">Funciones</a>
+        <a href="./guia.html">Guía completa</a>
         <a href="#privacidad">Privacidad</a>
         <a href="#faq">Preguntas frecuentes</a>
         <a href="mailto:flujomx.app@gmail.com">Contacto</a>
@@ -559,6 +560,7 @@
           <button class="tab-btn" type="button" data-tab="calendario">Calendario</button>
           <button class="tab-btn" type="button" data-tab="negocio">Modo Negocio</button>
           <button class="tab-btn" type="button" data-tab="fiscal">Estimación Fiscal</button>
+          <button class="tab-btn" type="button" data-tab="guia">Guía y Tour</button>
         </div>
 
         <div class="tour-panel">
@@ -570,6 +572,9 @@
               <li><span class="bullet-dot">•</span><span>Cálculo estimado de aguinaldo proporcional y prima vacacional (LFT).</span></li>
               <li><span class="bullet-dot">•</span><span>Si subes tu XML de nómina, reemplaza el estimado sin duplicar montos.</span></li>
             </ul>
+            <div id="tourCtaWrap" style="margin-top:22px;display:none;">
+              <a href="./guia.html" class="btn btn-primary">Abrir Guía completa →</a>
+            </div>
           </div>
           <div class="phone-stage">
             <div class="phone-frame" style="width: 276px;">
@@ -637,6 +642,13 @@
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">
+              <span>¿Es fácil de usar si nunca he llevado un control financiero?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">Sí. Al iniciar sesión por primera vez tienes un tour guiado de 5 pasos y dentro de Perfil cuentas con una guía completa de la app y de impuestos en México. También puedes consultarla aquí mismo en nuestra <a href="./guia.html" style="color:var(--primary);font-weight:700;">Guía completa de FlujoMX</a>.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
               <span>¿Cuándo estará disponible para iPhone (iOS)?</span>
               <span class="faq-chevron">▾</span>
             </button>
@@ -679,7 +691,8 @@
           <span>Flujo<span class="brand-mx">MX</span></span>
         </div>
         <div class="foot-links">
-          <a href="./privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>
+          <a href="./guia.html">Guía completa</a>
+          <a href="./privacidad.html">Política de privacidad</a>
           <a href="./eliminar-cuenta.html" target="_blank" rel="noopener">Eliminar cuenta</a>
           <a href="mailto:flujomx.app@gmail.com">flujomx.app@gmail.com</a>
         </div>
@@ -751,6 +764,17 @@
           "Reportes mensuales y anuales de referencia listos para revisar con tu contador."
         ],
         img: "./landing_imgs/fiscal.jpg"
+      },
+      guia: {
+        title: "Tour guiado paso a paso y Guía completa integrada",
+        desc: "No necesitas ser experto en finanzas ni en impuestos. Desde que abres FlujoMX te acompañamos con un recorrido interactivo y un manual siempre a la mano.",
+        bullets: [
+          "Tour guiado interactivo de 5 pasos al crear tu cuenta por primera vez.",
+          "Manual completo botón por botón para Modo Personal y Modo Negocio.",
+          "Guía Fiscal México 2026: Asalariados (605), RESICO (626), Deducciones D01–D10, Prestaciones LFT y 11 casos reales."
+        ],
+        img: "./landing_imgs/inicio.jpg",
+        showGuideCta: true
       }
     };
 
@@ -764,6 +788,8 @@
         document.getElementById("tourImg").src = d.img;
         document.getElementById("tourBullets").innerHTML = d.bullets
           .map(x => `<li><span class="bullet-dot">•</span><span>${x}</span></li>`).join("");
+        const ctaWrap = document.getElementById("tourCtaWrap");
+        if (ctaWrap) ctaWrap.style.display = d.showGuideCta ? "block" : "none";
       });
     });
 
