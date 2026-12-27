@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FlujoMX — Controla tus quincenas, tarjetas y finanzas en México</title>
-  <meta name="description" content="Organiza tu nómina quincenal, semanal o mensual, tarjetas de crédito, metas de ahorro, modo negocio RESICO y estimación fiscal en México. Privado y sin conectar tu banco." />
+  <title>FlujoMX — Finanzas Personales y Contabilidad Fiscal SAT (App + Web)</title>
+  <meta name="description" content="Controla tus quincenas, tarjetas, Modo Negocio RESICO y contabilidad fiscal del SAT en Android y FlujoMX Web sincronizados por QR. Lectura local de XML, sin bancos ni e.firma." />
   <style>
     :root,
     [data-theme="light"] {
@@ -493,12 +493,12 @@
         <span>Flujo<span class="brand-mx">MX</span></span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#negocio-web">Negocio y SAT</a>
         <a href="#funciones">Funciones</a>
         <a href="./guia.html">Guía completa</a>
         <a href="https://web.flujomx.app/" target="_blank" rel="noopener">FlujoMX Web</a>
         <a href="#privacidad">Privacidad</a>
-        <a href="#faq">Preguntas frecuentes</a>
-        <a href="mailto:flujomx.app@gmail.com">Contacto</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <div class="nav-actions">
         <button id="themeToggle" class="btn-icon" type="button" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema">🌙</button>
@@ -512,10 +512,10 @@
     <section class="hero" style="border-top:none;">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Finanzas personales y fiscales en México</div>
-          <h1>Controla tus quincenas, tarjetas e impuestos sin complicarte.</h1>
+          <div class="eyebrow">Finanzas personales y contabilidad fiscal · App + Web</div>
+          <h1>Controla tus quincenas, tu negocio y tus impuestos del SAT sin complicarte.</h1>
           <p class="hero-lead">
-            FlujoMX organiza tu nómina (quincenal, semanal o mensual), fechas de corte de tarjetas, metas de ahorro y modo negocio RESICO en un solo lugar — sin pedir contraseñas de tu banco.
+            FlujoMX une una <strong>app Android</strong> para tu día a día (quincenas, tarjetas, ahorro y flujo de negocio) con <strong>FlujoMX Web</strong> en tu computadora — sincronizados con un código QR, con lectura local de XML y sin pedir tu e.firma ni contraseñas bancarias.
           </p>
           <div class="store-row">
             <a id="ctaPlayHero" class="store-btn store-play" href="#descargar">
@@ -541,9 +541,9 @@
             </a>
           </div>
           <div class="trust-row">
-            <span class="trust-item"><span class="trust-check">✓</span> Sin vincular bancos</span>
+            <span class="trust-item"><span class="trust-check">✓</span> Sin e.firma ni bancos</span>
             <span class="trust-item"><span class="trust-check">✓</span> Lectura local de XML</span>
-            <span class="trust-item"><span class="trust-check">✓</span> Respaldo cifrado</span>
+            <span class="trust-item"><span class="trust-check">✓</span> App + Web por QR</span>
           </div>
         </div>
         <div class="phone-stage">
@@ -554,32 +554,63 @@
       </div>
     </section>
 
+    <section id="negocio-web">
+      <div class="container">
+        <div class="sec-head">
+          <div class="eyebrow">Contabilidad fiscal y Modo Negocio</div>
+          <h2>Tu control del SAT en el celular y el trabajo pesado en tu computadora.</h2>
+          <p>FlujoMX App y FlujoMX Web se complementan en tiempo real escaneando un código QR — sin crear cuentas nuevas ni subir tu e.firma.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-num">01 · APP EN TU CELULAR</div>
+            <h3>Día a día y dinero libre real</h3>
+            <p>Consulta al instante cuánto dinero te queda libre después de ISR + IVA, vigila tu límite anual RESICO ($3.5M), registra ventas o gastos en segundos y revisa tus Acuses SAT en solo lectura.</p>
+          </div>
+          <div class="card">
+            <div class="card-num">02 · FLUJOMX WEB (POR QR)</div>
+            <h3>XML masivos, Acuses y Excel en PC</h3>
+            <p>Vincula tu celular con QR en <strong>web.flujomx.app</strong> para cargar archivos .ZIP / XML CFDI 4.0 localmente, leer Acuses PDF del SAT con arrastre automático de IVA a favor, seguir la guía para declarar, exportar Excel (.xlsx) y activar el Modo Contador.</p>
+          </div>
+          <div class="card">
+            <div class="card-num">03 · REGÍMENES EN MÉXICO</div>
+            <h3>Cálculo al peso (Art. 20 CFF)</h3>
+            <p><strong>RESICO (626)</strong> y <strong>Sueldos y Salarios (605 · Declaración Anual y LFT)</strong> validados con XML reales. <strong>Actividad Empresarial (612)</strong>, <strong>Arrendamiento (606)</strong> y <strong>Plataformas Tecnológicas (625)</strong> disponibles en fase <em>Beta</em>.</p>
+          </div>
+        </div>
+        <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+          <a href="https://web.flujomx.app/" target="_blank" rel="noopener" class="btn btn-primary">Abrir FlujoMX Web (web.flujomx.app) ↗</a>
+          <a href="#funciones" class="btn" style="border:1px solid var(--border-strong);">Explorar pantallas de la app ↓</a>
+        </div>
+      </div>
+    </section>
+
     <section id="funciones">
       <div class="container">
         <div class="sec-head">
           <div class="eyebrow">Explora la app</div>
-          <h2>Todo diseñado para cómo realmente cobramos y pagamos en México.</h2>
-          <p>Selecciona un módulo para ver la pantalla real de FlujoMX.</p>
+          <h2>Modo Negocio, impuestos del SAT y tus finanzas personales en un solo lugar.</h2>
+          <p>Selecciona un módulo para ver las pantallas reales de FlujoMX.</p>
         </div>
 
         <div class="tabs-bar" role="tablist" aria-label="Módulos de FlujoMX">
-          <button class="tab-btn active" type="button" data-tab="nomina">Nómina</button>
+          <button class="tab-btn active" type="button" data-tab="negocio">Modo Negocio</button>
+          <button class="tab-btn" type="button" data-tab="fiscal">Estimación Fiscal</button>
+          <button class="tab-btn" type="button" data-tab="nomina">Nómina</button>
           <button class="tab-btn" type="button" data-tab="tdc">Tarjetas (TDC)</button>
           <button class="tab-btn" type="button" data-tab="ahorro">Ahorro</button>
           <button class="tab-btn" type="button" data-tab="calendario">Calendario</button>
-          <button class="tab-btn" type="button" data-tab="negocio">Modo Negocio</button>
-          <button class="tab-btn" type="button" data-tab="fiscal">Estimación Fiscal</button>
           <button class="tab-btn" type="button" data-tab="guia">Guía y Tour</button>
         </div>
 
         <div class="tour-panel">
           <div class="tour-copy">
-            <h3 id="tourTitle">Tu nómina a tu ritmo: quincenal, semanal o por sueldo diario</h3>
-            <p id="tourDesc">Configura tu sueldo fijo, por día trabajado o importa directamente tu recibo XML de nómina para ver cuánto dinero libre te queda cada periodo.</p>
+            <h3 id="tourTitle">Modo Negocio para RESICO, freelancers y emprendedores</h3>
+            <p id="tourDesc">Lleva tu flujo diario en el celular y haz la carga masiva de facturas XML/.ZIP y Acuses PDF en FlujoMX Web sincronizado por QR.</p>
             <ul id="tourBullets" class="bullet-list">
-              <li><span class="bullet-dot">•</span><span>Soporte para quincenas reales (15 y 16 días), semanas o pago mensual.</span></li>
-              <li><span class="bullet-dot">•</span><span>Cálculo estimado de aguinaldo proporcional y prima vacacional (LFT).</span></li>
-              <li><span class="bullet-dot">•</span><span>Si subes tu XML de nómina, reemplaza el estimado sin duplicar montos.</span></li>
+              <li><span class="bullet-dot">•</span><span>Ve tu utilidad libre real después de gastos e impuestos, y vigila tu límite anual RESICO ($3.5M).</span></li>
+              <li><span class="bullet-dot">•</span><span>Sube XML CFDI 4.0, .ZIP y Acuses PDF desde tu PC en web.flujomx.app y míralos reflejados al instante en la app.</span></li>
+              <li><span class="bullet-dot">•</span><span>Retira dinero libre de tu negocio hacia tu flujo personal cuando quieras sin mezclar cuentas.</span></li>
             </ul>
             <div id="tourCtaWrap" style="margin-top:22px;display:none;">
               <a href="./guia.html" class="btn btn-primary">Abrir Guía completa →</a>
@@ -587,7 +618,7 @@
           </div>
           <div class="phone-stage">
             <div class="phone-frame" style="width: 276px;">
-              <img id="tourImg" src="./landing_imgs/nomina.jpg" alt="Captura de FlujoMX" />
+              <img id="tourImg" src="./landing_imgs/negocio.jpg" alt="Captura de FlujoMX" />
             </div>
           </div>
         </div>
@@ -609,13 +640,13 @@
           </div>
           <div class="card">
             <div class="card-num">02 · LOCAL + CIFRADO</div>
-            <h3>XML procesados en tu teléfono</h3>
-            <p>Tus recibos de nómina y facturas CFDI 4.0 se leen directamente en tu dispositivo. Tu respaldo en la nube viaja cifrado por HTTPS.</p>
+            <h3>XML procesados localmente</h3>
+            <p>Tus recibos de nómina, facturas CFDI 4.0 y Acuses PDF se leen directo en tu teléfono o navegador en <strong>web.flujomx.app</strong>. Tu respaldo en la nube viaja cifrado por HTTPS.</p>
           </div>
           <div class="card">
             <div class="card-num">03 · CONTROL TOTAL</div>
-            <h3>Elimina tu cuenta cuando quieras</h3>
-            <p>Puedes borrar tu respaldo o eliminar tu cuenta completa y todos sus datos desde Perfil o desde nuestra página de eliminación.</p>
+            <h3>Acceso Web por QR y borrado total</h3>
+            <p>Vincula tu computadora escaneando un código QR desde la app (sin crear otra contraseña) y borra tu respaldo o tu cuenta completa cuando quieras desde Perfil o la página de eliminación.</p>
           </div>
         </div>
       </div>
@@ -630,10 +661,17 @@
         <div class="faq-list">
           <div class="faq-item open">
             <button class="faq-q" type="button">
+              <span>¿Cómo se complementan FlujoMX App y FlujoMX Web?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a"><strong>FlujoMX App (Android)</strong> es para tu día a día: quincenas, gastos, tarjetas, ahorro y el resumen en vivo de cuánto te queda libre en tu negocio después de ISR e IVA. <strong>FlujoMX Web (web.flujomx.app)</strong> se vincula en segundos escaneando un QR desde la app para hacer el trabajo pesado en tu PC: subir archivos .ZIP/XML del SAT, Acuses PDF, ver el desglose fiscal detallado, exportar a Excel (.xlsx) y usar el Modo Contador.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
               <span>¿FlujoMX es gratis?</span>
               <span class="faq-chevron">▾</span>
             </button>
-            <div class="faq-a">Sí, la descarga es gratuita e incluye el control completo de finanzas personales (quincenas, gastos, tarjetas, ahorro y calendario). El Modo Negocio avanzado estará disponible en el Plan Pro.</div>
+            <div class="faq-a">Sí, la descarga es gratuita e incluye el control completo de finanzas personales en la app (quincenas, gastos, tarjetas, ahorro y calendario). Durante la beta cerrada también puedes probar Modo Negocio y FlujoMX Web sin costo.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">
@@ -647,21 +685,21 @@
               <span>¿Necesito dar acceso a mis cuentas bancarias o a mi e.firma?</span>
               <span class="faq-chevron">▾</span>
             </button>
-            <div class="faq-a">Nunca. No solicitamos contraseñas bancarias ni archivos de e.firma. Todo se controla con tus registros manuales o leyendo archivos XML locales en tu propio teléfono.</div>
+            <div class="faq-a">Nunca. No solicitamos contraseñas bancarias, CIEC ni archivos de e.firma. Todo funciona con tus registros manuales o leyendo archivos XML y Acuses PDF localmente en tu propio dispositivo o navegador.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">
-              <span>¿Es fácil de usar si nunca he llevado un control financiero?</span>
+              <span>¿Qué regímenes fiscales del SAT soporta?</span>
               <span class="faq-chevron">▾</span>
             </button>
-            <div class="faq-a">Sí. Al iniciar sesión por primera vez tienes un tour guiado de 5 pasos y dentro de Perfil cuentas con una guía completa de la app y de impuestos en México. También puedes consultarla aquí mismo en nuestra <a href="./guia.html" style="color:var(--primary);font-weight:700;">Guía completa de FlujoMX</a>.</div>
+            <div class="faq-a"><strong>RESICO Personas Físicas (626)</strong> y <strong>Sueldos y Salarios (605 · Declaración Anual y LFT)</strong> están validados con XML y acuses reales. <strong>Actividad Empresarial y Profesional (612)</strong>, <strong>Arrendamiento (606)</strong> y <strong>Plataformas Tecnológicas (625)</strong> están disponibles en fase <em>Beta</em>.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">
               <span>¿Cuándo estará disponible para iPhone (iOS)?</span>
               <span class="faq-chevron">▾</span>
             </button>
-            <div class="faq-a">Primero lanzamos en Google Play para Android y la versión para App Store (iOS) está en nuestra siguiente etapa. Escríbenos a flujomx.app@gmail.com si quieres que te avisemos en cuanto salga.</div>
+            <div class="faq-a">Primero lanzamos en Google Play para Android (ya en beta cerrada) junto con FlujoMX Web, y la versión para App Store (iOS) está en nuestra siguiente etapa. Escríbenos a flujomx.app@gmail.com si quieres que te avisemos en cuanto salga.</div>
           </div>
         </div>
       </div>
@@ -729,12 +767,12 @@
   <script>
     const TABS = {
       nomina: {
-        title: "Tu nómina a tu ritmo: quincenal, semanal o por sueldo diario",
-        desc: "Configura tu sueldo fijo, por día trabajado o importa directamente tu recibo XML de nómina para ver cuánto dinero libre te queda cada periodo.",
+        title: "Tu nómina a tu ritmo y Declaración Anual (605)",
+        desc: "Configura tu sueldo quincenal, semanal o por día trabajado en la app, y sube tus XML de nómina y deducciones personales (D01–D10) en FlujoMX Web para simular tu Declaración Anual.",
         bullets: [
           "Soporte para quincenas reales (15 y 16 días), semanas o pago mensual.",
-          "Cálculo estimado de aguinaldo proporcional y prima vacacional (LFT).",
-          "Si subes tu XML de nómina, reemplaza el estimado sin duplicar montos."
+          "Cálculo de aguinaldo, prima vacacional y días de vacaciones según LFT 2026.",
+          "Simulador anual Art. 152 y exportación a Excel (.xlsx) en web.flujomx.app."
         ],
         img: "./landing_imgs/nomina.jpg"
       },
@@ -769,22 +807,22 @@
         img: "./landing_imgs/calendario.jpg"
       },
       negocio: {
-        title: "Modo Negocio para freelancers, emprendedores y RESICO",
-        desc: "Separa tus finanzas personales de las de tu actividad comercial y conoce tu utilidad neta real después de gastos e impuestos.",
+        title: "Modo Negocio para RESICO, freelancers y emprendedores",
+        desc: "Lleva tu flujo diario en el celular y haz la carga masiva de facturas XML/.ZIP y Acuses PDF en FlujoMX Web sincronizado por QR.",
         bullets: [
-          "Registra ventas, gastos operativos e importa facturas XML (CFDI 4.0).",
-          "Monitorea tu límite anual de RESICO Persona Física en tiempo real.",
-          "Enlaza el dinero libre de tu negocio hacia tu flujo personal cuando quieras."
+          "Ve tu utilidad libre real después de gastos e impuestos, y vigila tu límite anual RESICO ($3.5M).",
+          "Sube XML CFDI 4.0, .ZIP y Acuses PDF desde tu PC en web.flujomx.app y míralos reflejados al instante en la app.",
+          "Retira dinero libre de tu negocio hacia tu flujo personal cuando quieras sin mezclar cuentas."
         ],
         img: "./landing_imgs/negocio.jpg"
       },
       fiscal: {
-        title: "Estimación fiscal clara en México (ISR e IVA)",
-        desc: "Visualiza cuánto ISR e IVA se estima apartar cada mes para que el día 17 nunca te tome por sorpresa.",
+        title: "Contabilidad fiscal clara al peso (Art. 20 CFF)",
+        desc: "Visualiza en tu celular cuánto ISR e IVA apartar cada mes, y abre FlujoMX Web en tu PC para el desglose completo, Acuses SAT, guía de declaración y Excel.",
         bullets: [
-          "Desglose claro de base gravable, IVA trasladado, IVA acreditable y retenciones.",
-          "Total estimado a apartar y utilidad real después de impuestos.",
-          "Reportes mensuales y anuales de referencia listos para revisar con tu contador."
+          "Cálculo exacto de ISR, IVA trasladado, IVA acreditable, retenciones y arrastre de IVA a favor.",
+          "RESICO (626) y Sueldos y Salarios (605) validados; Actividad Empresarial (612), Arrendamiento (606) y Plataformas (625) en Beta.",
+          "Reportes Excel (.xlsx), CSV y Modo Contador (solo lectura) en web.flujomx.app."
         ],
         img: "./landing_imgs/fiscal.jpg"
       },
@@ -793,7 +831,7 @@
         desc: "No necesitas ser experto en finanzas ni en impuestos. Desde que abres FlujoMX te acompañamos con un recorrido interactivo y un manual siempre a la mano.",
         bullets: [
           "Tour guiado interactivo de 5 pasos al crear tu cuenta por primera vez.",
-          "Manual completo botón por botón para Modo Personal y Modo Negocio.",
+          "Manual completo botón por botón para Modo Personal, Modo Negocio y FlujoMX Web.",
           "Guía Fiscal México 2026: Asalariados (605), RESICO (626), Deducciones D01–D10, Prestaciones LFT y 11 casos reales."
         ],
         img: "./landing_imgs/inicio.jpg",
